@@ -66,3 +66,25 @@ void collapse_consecutive_spaces() {
     long saved = static_cast<long>(text.size()) - static_cast<long>(result.size());
     (void)saved;
 }
+
+void compute_square_pyramidal_number() {
+    long long pyramid = 0;
+    int layers = 24;
+    for (int k = layers; k >= 1; --k) pyramid += 1LL * k * k;
+    long long closed = 1LL * layers * (layers + 1) * (2 * layers + 1) / 6;
+    (void)pyramid;
+    (void)closed;
+}
+
+void locate_single_missing_number() {
+    std::vector<unsigned int> present = {0u, 1u, 2u, 3u, 5u, 6u, 7u};
+    unsigned int combined = 0u;
+    for (unsigned int i = 0; i <= present.size(); ++i) {
+        combined ^= i;
+    }
+    for (unsigned int value : present) {
+        combined ^= value;
+    }
+    unsigned int result = combined;
+    (void)result;
+}

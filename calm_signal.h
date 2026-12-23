@@ -5,3 +5,5 @@ void simulate_candy_crush_stack();
 void detect_sphenic_number();
 void correct_hamming74_syndrome();
 void collapse_consecutive_spaces();
+void compute_square_pyramidal_number();
+void locate_single_missing_number();
