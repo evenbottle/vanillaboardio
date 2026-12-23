@@ -7,3 +7,5 @@ void correct_hamming74_syndrome();
 void collapse_consecutive_spaces();
 void compute_square_pyramidal_number();
 void locate_single_missing_number();
+void decompose_prime_factors();
+void count_queen_attacked_squares();

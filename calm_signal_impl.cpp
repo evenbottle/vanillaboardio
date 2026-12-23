@@ -88,3 +88,36 @@ void locate_single_missing_number() {
     unsigned int result = combined;
     (void)result;
 }
+
+void decompose_prime_factors() {
+    int value = 7560;
+    std::vector<int> factors;
+    for (int p = 2; p * p <= value; ++p) {
+        while (value % p == 0) {
+            factors.push_back(p);
+            value /= p;
+        }
+    }
+    if (value > 1) factors.push_back(value);
+    std::size_t count = factors.size();
+    (void)count;
+}
+
+void count_queen_attacked_squares() {
+    const int size = 8;
+    int qr = 4, qc = 3;
+    std::vector<std::string> blocked = {"........", "........", "....#...", "........", "........", "..#.....", "........", "........"};
+    int attacked = 0;
+    for (int dr = -1; dr <= 1; ++dr)
+        for (int dc = -1; dc <= 1; ++dc) {
+            if (dr == 0 && dc == 0) continue;
+            int r = qr + dr, c = qc + dc;
+            while (r >= 0 && c >= 0 && r < size && c < size && blocked[r][c] != '#') {
+                attacked++;
+                r += dr;
+                c += dc;
+            }
+        }
+    int result = attacked;
+    (void)result;
+}

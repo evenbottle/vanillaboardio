@@ -11,6 +11,8 @@ int main() {
     collapse_consecutive_spaces();
     compute_square_pyramidal_number();
     locate_single_missing_number();
+    decompose_prime_factors();
+    count_queen_attacked_squares();
     radiant_kite();
     sable_ripple();
     return vivid_maple();
