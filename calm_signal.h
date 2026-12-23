@@ -1,0 +1,7 @@
+#include <string>
+#include <vector>
+
+void simulate_candy_crush_stack();
+void detect_sphenic_number();
+void correct_hamming74_syndrome();
+void collapse_consecutive_spaces();
