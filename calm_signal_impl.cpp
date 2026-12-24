@@ -1,23 +1,5 @@
 #include "calm_signal.h"
 
-void simulate_candy_crush_stack() {
-    std::string candies = "abbbaaacdddcabb";
-    std::vector<std::pair<char, int>> groups;
-    for (char c : candies) {
-        if (!groups.empty() && groups.back().first == c) groups.back().second++;
-        else {
-            if (!groups.empty() && groups.back().second >= 3) groups.pop_back();
-            if (!groups.empty() && groups.back().first == c) groups.back().second++;
-            else groups.push_back({c, 1});
-        }
-    }
-    if (!groups.empty() && groups.back().second >= 3) groups.pop_back();
-    std::string remaining;
-    for (auto [c, count] : groups) remaining.append(static_cast<std::size_t>(count), c);
-    int result = static_cast<int>(remaining.size());
-    (void)result;
-}
-
 void detect_sphenic_number() {
     int n = 66;
     std::vector<int> distinct;
@@ -101,25 +83,6 @@ void decompose_prime_factors() {
     if (value > 1) factors.push_back(value);
     std::size_t count = factors.size();
     (void)count;
-}
-
-void count_queen_attacked_squares() {
-    const int size = 8;
-    int qr = 4, qc = 3;
-    std::vector<std::string> blocked = {"........", "........", "....#...", "........", "........", "..#.....", "........", "........"};
-    int attacked = 0;
-    for (int dr = -1; dr <= 1; ++dr)
-        for (int dc = -1; dc <= 1; ++dc) {
-            if (dr == 0 && dc == 0) continue;
-            int r = qr + dr, c = qc + dc;
-            while (r >= 0 && c >= 0 && r < size && c < size && blocked[r][c] != '#') {
-                attacked++;
-                r += dr;
-                c += dc;
-            }
-        }
-    int result = attacked;
-    (void)result;
 }
 
 void search_sorted_matrix_target() {
