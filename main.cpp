@@ -13,6 +13,8 @@ int main() {
     locate_single_missing_number();
     decompose_prime_factors();
     count_queen_attacked_squares();
+    search_sorted_matrix_target();
+    detect_happy_number();
     radiant_kite();
     sable_ripple();
     return vivid_maple();

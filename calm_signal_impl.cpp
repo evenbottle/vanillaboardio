@@ -121,3 +121,35 @@ void count_queen_attacked_squares() {
     int result = attacked;
     (void)result;
 }
+
+void search_sorted_matrix_target() {
+    std::vector<std::vector<int>> m = {{1, 4, 7, 11, 15}, {2, 5, 8, 12, 19}, {3, 6, 9, 16, 22}, {10, 13, 14, 17, 24}};
+    int target = 16;
+    int r = 0, c = static_cast<int>(m[0].size()) - 1;
+    int comparisons = 0;
+    bool found = false;
+    while (r < static_cast<int>(m.size()) && c >= 0) {
+        comparisons++;
+        if (m[r][c] == target) { found = true; break; }
+        if (m[r][c] > target) c--; else r++;
+    }
+    int result = found ? comparisons : -comparisons;
+    (void)result;
+}
+
+void detect_happy_number() {
+    int n = 19;
+    int slow = n, fast = n;
+    do {
+        int s = 0;
+        for (int t = slow; t > 0; t /= 10) s += (t % 10) * (t % 10);
+        slow = s;
+        for (int rep = 0; rep < 2; ++rep) {
+            int q = 0;
+            for (int t = fast; t > 0; t /= 10) q += (t % 10) * (t % 10);
+            fast = q;
+        }
+    } while (slow != fast);
+    bool happy = (slow == 1);
+    (void)happy;
+}
