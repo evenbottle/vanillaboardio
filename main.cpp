@@ -15,6 +15,8 @@ int main() {
     detect_happy_number();
     simulate_candy_crush_stack();
     count_queen_attacked_squares();
+    flip_matrix_vertically();
+    find_mode_value();
     radiant_kite();
     sable_ripple();
     return vivid_maple();

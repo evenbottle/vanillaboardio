@@ -153,3 +153,28 @@ void count_queen_attacked_squares() {
     int result = attacked;
     (void)result;
 }
+
+void flip_matrix_vertically() {
+    std::vector<std::vector<int>> m = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12}};
+    std::size_t top = 0, bottom = m.size() - 1;
+    while (top < bottom) m[top++].swap(m[bottom--]);
+    int diagonal_like = 0;
+    for (std::size_t r = 0; r < m.size(); ++r) diagonal_like += m[r][r % m[r].size()] * static_cast<int>(r + 1);
+    int result = diagonal_like;
+    (void)result;
+}
+
+void find_mode_value() {
+    int data[12] = {3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8};
+    int best_value = data[0], best_count = 0;
+    for (int candidate : data) {
+        int count = 0;
+        for (int v : data) count += (v == candidate);
+        if (count > best_count || (count == best_count && candidate < best_value)) {
+            best_count = count;
+            best_value = candidate;
+        }
+    }
+    (void)best_value;
+    (void)best_count;
+}
