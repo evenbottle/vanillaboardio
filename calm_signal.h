@@ -12,3 +12,5 @@ void detect_happy_number();
 void simulate_candy_crush_stack();
 void count_queen_attacked_squares();
 void find_mode_value();
+void flip_matrix_vertically();
+void add_modulo_wrap();

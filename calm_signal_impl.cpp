@@ -168,3 +168,21 @@ void find_mode_value() {
     (void)best_value;
     (void)best_count;
 }
+
+void flip_matrix_vertically() {
+    std::vector<std::vector<int>> m = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12}};
+    std::size_t top = 0, bottom = m.size() - 1;
+    while (top < bottom) m[top++].swap(m[bottom--]);
+    int diagonal_like = 0;
+    for (std::size_t r = 0; r < m.size(); ++r) diagonal_like += m[r][r % m[r].size()] * static_cast<int>(r + 1);
+    int result = diagonal_like;
+    (void)result;
+}
+
+void add_modulo_wrap() {
+    long long first_addend = 987654321LL;
+    long long second_addend = 876543219LL;
+    long long modulus = 1000000007LL;
+    long long wrapped = (first_addend % modulus + second_addend % modulus) % modulus;
+    (void)wrapped;
+}

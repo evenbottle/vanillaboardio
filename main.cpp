@@ -16,6 +16,8 @@ int main() {
     simulate_candy_crush_stack();
     count_queen_attacked_squares();
     find_mode_value();
+    flip_matrix_vertically();
+    add_modulo_wrap();
     radiant_kite();
     sable_ripple();
     return vivid_maple();
