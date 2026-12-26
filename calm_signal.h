@@ -14,3 +14,5 @@ void count_queen_attacked_squares();
 void find_mode_value();
 void flip_matrix_vertically();
 void add_modulo_wrap();
+void compute_heron_area_scaled();
+void detect_niven_in_base();

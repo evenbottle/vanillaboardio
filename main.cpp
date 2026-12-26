@@ -18,6 +18,8 @@ int main() {
     find_mode_value();
     flip_matrix_vertically();
     add_modulo_wrap();
+    compute_heron_area_scaled();
+    detect_niven_in_base();
     radiant_kite();
     sable_ripple();
     return vivid_maple();

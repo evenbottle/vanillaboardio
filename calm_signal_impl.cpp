@@ -186,3 +186,26 @@ void add_modulo_wrap() {
     long long wrapped = (first_addend % modulus + second_addend % modulus) % modulus;
     (void)wrapped;
 }
+
+void compute_heron_area_scaled() {
+    long long a = 5, b = 6, c = 7;
+    long long sixteen_area_sq = 4 * a * a * b * b - (c * c - a * a - b * b) * (c * c - a * a - b * b);
+    long long root = 0;
+    while ((root + 1) * (root + 1) <= sixteen_area_sq) {
+        ++root;
+    }
+    long long area_milli = root * 1000 / 4;
+    long long result = area_milli;
+    (void)result;
+}
+
+void detect_niven_in_base() {
+    int n = 18, base = 3;
+    int digit_sum = 0;
+    for (int t = n; t > 0; t /= base) digit_sum += t % base;
+    bool niven = digit_sum != 0 && n % digit_sum == 0;
+    int decimal_sum = 0;
+    for (int t = n; t > 0; t /= 10) decimal_sum += t % 10;
+    (void)niven;
+    (void)decimal_sum;
+}
